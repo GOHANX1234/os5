@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "OS5",
+    "slug": "os5",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "os5",
+    "updates": {
+      "enabled": true,
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/4e4a264c-7a8f-4079-9ac8-45caf11862a0"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.os5.streaming",
+      "runtimeVersion": {
+        "policy": "appVersion"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#07070F",
+        "foregroundImage": "./assets/images/icon.png"
+      },
+      "package": "com.os5.streaming",
+      "softwareKeyboardLayoutMode": "pan",
+      "predictiveBackGestureEnabled": false,
+      "runtimeVersion": "1.0.0"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-updates",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#07070F",
+          "image": "./assets/images/splash.png",
+          "resizeMode": "cover"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4e4a264c-7a8f-4079-9ac8-45caf11862a0"
+      }
+    }
+  }
+}

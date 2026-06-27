@@ -1,0 +1,36 @@
+# Dependencies (installed during EAS build)
+node_modules/
+
+# Cache directories (cause permission errors)
+.cache/
+.cache
+**/.cache/
+**/.cache
+
+# Expo cache
+.expo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test files
+__tests__/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Build artifacts
+dist/
+web-build/
+android/
+ios/
+
+# Dev tools
+.vscode/
+.idea/
